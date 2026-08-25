@@ -1,4 +1,9 @@
 # MozaHeat
+![MozaHeat](screenshot.png)
+
+*Поверх игры (borderless windowed):*
+
+<img src="ingame.png" width="700">
 
 Компактный оверлей температуры для баз MOZA. Читает датчики **напрямую с базы
 по её серийному протоколу** — быстрее и свежее, чем Pit House пишет свой лог.
