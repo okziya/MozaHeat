@@ -1,6 +1,6 @@
 # MozaHeat
 
-![MozaHeat](screenshot.png)
+![MozaHeat](Screenshot.png)
 
 *Поверх игры (borderless windowed):*
 
